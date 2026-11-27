@@ -1,0 +1,10 @@
+{
+  "name": "Varejo Equipe 28",
+  "dataColors": ["#7030A0", "#2E86AB", "#F18F01", "#C73E1D", "#3B8F5A", "#8E7DBE", "#6C757D", "#E0A458"],
+  "background": "#FFFFFF",
+  "foreground": "#2B2B2B",
+  "tableAccent": "#7030A0",
+  "good": "#3B8F5A",
+  "neutral": "#F18F01",
+  "bad": "#C73E1D"
+}
