@@ -1,0 +1,57 @@
+id_produto,nome_produto,categoria,preco,custo,margem_unit,margem_pct
+1,Eletrônicos Item 01,Eletrônicos,2317.69,1950.11,367.58,0.158598
+2,Eletrônicos Item 02,Eletrônicos,853.93,694.03,159.9,0.187252
+3,Eletrônicos Item 03,Eletrônicos,453.24,362.64,90.6,0.199894
+4,Eletrônicos Item 04,Eletrônicos,2363.91,2016.4,347.51,0.147006
+5,Eletrônicos Item 05,Eletrônicos,2145.17,1758.62,386.55,0.180196
+6,Eletrônicos Item 06,Eletrônicos,2015.7,1587.02,428.68,0.212671
+7,Eletrônicos Item 07,Eletrônicos,2964.25,2450.08,514.17,0.173457
+8,Moda Item 01,Moda,343.89,171.42,172.47,0.501527
+9,Moda Item 02,Moda,389.83,247.47,142.36,0.365185
+10,Moda Item 03,Moda,377.64,226.58,151.06,0.400011
+11,Moda Item 04,Moda,86.59,46.11,40.48,0.46749
+12,Moda Item 05,Moda,341.99,159.98,182.01,0.532209
+13,Moda Item 06,Moda,171.14,84.03,87.11,0.508998
+14,Moda Item 07,Moda,51.08,23.79,27.29,0.53426
+15,Casa Item 01,Casa e Decoração,197.27,127.02,70.25,0.356111
+16,Casa Item 02,Casa e Decoração,100.87,72.01,28.86,0.286111
+17,Casa Item 03,Casa e Decoração,34.38,21.86,12.52,0.364165
+18,Casa Item 04,Casa e Decoração,349.84,211.92,137.92,0.394237
+19,Casa Item 05,Casa e Decoração,515.15,340.37,174.78,0.33928
+20,Casa Item 06,Casa e Decoração,512.99,354.94,158.05,0.308096
+21,Casa Item 07,Casa e Decoração,532.11,364.45,167.66,0.315085
+22,Beleza Item 01,Beleza,236.14,146.06,90.08,0.381469
+23,Beleza Item 02,Beleza,118.45,70.72,47.73,0.402955
+24,Beleza Item 03,Beleza,33.55,22.41,11.14,0.332042
+25,Beleza Item 04,Beleza,145.34,82.23,63.11,0.434223
+26,Beleza Item 05,Beleza,30.29,18.63,11.66,0.384946
+27,Beleza Item 06,Beleza,105.09,58.33,46.76,0.444952
+28,Beleza Item 07,Beleza,247.8,164.91,82.89,0.334504
+29,Esporte Item 01,Esporte,457.77,342.18,115.59,0.252507
+30,Esporte Item 02,Esporte,637.81,412.62,225.19,0.353068
+31,Esporte Item 03,Esporte,579.86,400.23,179.63,0.309782
+32,Esporte Item 04,Esporte,80.39,60.17,20.22,0.251524
+33,Esporte Item 05,Esporte,229.76,172.36,57.4,0.249826
+34,Esporte Item 06,Esporte,150.34,96.95,53.39,0.355128
+35,Esporte Item 07,Esporte,310.94,202.48,108.46,0.348813
+36,Livros Item 01,Livros,96.08,64.08,32,0.333056
+37,Livros Item 02,Livros,111.29,75.26,36.03,0.323749
+38,Livros Item 03,Livros,54.76,38.53,16.23,0.296384
+39,Livros Item 04,Livros,59.01,44.62,14.39,0.243857
+40,Livros Item 05,Livros,24.41,16.89,7.52,0.30807
+41,Livros Item 06,Livros,72.27,46.49,25.78,0.356718
+42,Livros Item 07,Livros,82.06,54.3,27.76,0.338289
+43,Brinquedos Item 01,Brinquedos,156.04,94.8,61.24,0.392463
+44,Brinquedos Item 02,Brinquedos,249.28,172.21,77.07,0.30917
+45,Brinquedos Item 03,Brinquedos,30.27,19.09,11.18,0.369343
+46,Brinquedos Item 04,Brinquedos,105.36,66.47,38.89,0.369115
+47,Brinquedos Item 05,Brinquedos,42.6,28.56,14.04,0.329577
+48,Brinquedos Item 06,Brinquedos,52.07,31.42,20.65,0.396582
+49,Brinquedos Item 07,Brinquedos,34.09,23.62,10.47,0.307128
+50,Informática Item 01,Informática,2754.74,2354.21,400.53,0.145397
+51,Informática Item 02,Informática,188.77,155.47,33.3,0.176405
+52,Informática Item 03,Informática,2013.33,1658.53,354.8,0.176225
+53,Informática Item 04,Informática,2629.33,2227.53,401.8,0.152815
+54,Informática Item 05,Informática,1641.29,1434.43,206.86,0.126035
+55,Informática Item 06,Informática,3866.65,3300.65,566,0.14638
+56,Informática Item 07,Informática,1293.9,1127.34,166.56,0.128727
