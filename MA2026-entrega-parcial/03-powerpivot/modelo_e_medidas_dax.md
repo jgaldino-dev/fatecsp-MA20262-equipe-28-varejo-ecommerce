@@ -135,7 +135,8 @@ A formatação altera apenas a exibição, sem arredondar as fórmulas.
 
 ## Conferência realizada no Excel
 
-Os resultados abaixo foram informados pelo usuário e conferidos nas capturas. A execução independente dos scripts SQL e a comparação por canal continuam pendentes; os valores por canal acima são referências, não resultados validados nesta etapa.
+Os resultados abaixo foram informados pelo usuário e conferidos nas capturas. A execução independente dos scripts SQL executada: totais, oito categorias, anos e ticket coincidiram com os resultados do Excel na precisão de exibição. Os extremos por canal foram confirmados em SQL; a comparação por canal com uma Tabela Dinâmica DAX continua pendente. Veja o [registro SQL](../../MA2026-entrega-final/02-bancodedados-sql/README.md).
+
 
 | Medida | Resultado exibido |
 |---|---:|
@@ -153,7 +154,7 @@ Os resultados abaixo foram informados pelo usuário e conferidos nas capturas. A
 | `m_margem_valida` | R$ 674.112,94 |
 | `m_margem_pct` | 16,62% |
 
-O ticket foi calculado sem erro no Excel, ainda sem comparação independente com os dados.
+O ticket foi confirmado independentemente em SQL: R$ 1.314,35, usando receita de itens de pedidos entregues dividida pela contagem distinta desses pedidos.
 
 ### Por ano — Linhas: Calendario[Ano]
 
